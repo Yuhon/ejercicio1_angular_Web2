@@ -1,0 +1,33 @@
+/* nav.component.css */
+nav {
+  background-color: #333;
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;   /* quita viñetas */
+  margin: 0;
+  padding: 0;
+  display: flex;      /* coloca los elementos en fila */
+}
+
+nav ul li {
+  margin-right: 30px; /* separa cada enlace */
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;  /*Tamaño de la letra*/
+}
+
+nav ul li a:hover{
+  color:purple;
+  font-size: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin: 10px;
+  font-size: 50px;
+}

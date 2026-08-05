@@ -1,0 +1,10 @@
+footer {
+    background-color: #333;   /* color de fondo */
+    color: #fff;              /* color del texto */
+    text-align: center;       /* centra el contenido */
+    padding: 15px 0;          /* espacio interno */
+    position: fixed;          /* lo fija en la parte inferior */
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}
