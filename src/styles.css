@@ -11,6 +11,8 @@
 body {
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
+    background-color: #ffffff;
+    background-image: url("https://i.pinimg.com/736x/fc/ad/5c/fcad5ce5643c8a325fe0bebad9b4f654.jpg");
 }
 
 img, picture, video, canvas, svg {
@@ -28,4 +30,25 @@ p, h1, h2, h3, h4, h5, h6 {
 
 #root, #__next {
     isolation: isolate;
+}
+
+/* ---- Layout: footer siempre al fondo ---- */
+html, body {
+    height: 100%;
+}
+
+app-root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+.franja-horizontal {
+    background-color: #ff00aa; 
+    width: 100%;               /* Ocupa todo el ancho de la pantalla */
+    height: 30px;              
 }

@@ -1,1 +1,35 @@
-<app-tarjeta-producto></app-tarjeta-producto>
+<!--
+
+<p>Esto es la interpolación, usando esta simbología podemos traer datos o formulas en la página web</p>
+
+<p>Tu nombre es {{nombre}} y tienes {{edad}} años y el otro año tendras 27 años</p>
+<br>
+<p>La multiplicación de 8 x 7 es = {{8*7}}</p>
+
+<p>Mientras que tenemos cosas como for</p>
+
+-->
+
+<div class="franja-horizontal"></div>
+
+<section class="catalogo">
+    <h1>Bienvenidos a la Tienda Vitual </h1>
+    <h3>Aquí encontraras todos los productos que necesites</h3>
+
+    <div class="productos">
+        @for(producto of productos; track producto.id){
+        <div class="producto">
+            <img src="{{producto.img}}" alt="Producto">
+            <h3>{{producto.nombre}}</h3>
+            <p>$ {{producto.precio}}</p>
+            <p>{{producto.stock}}</p>
+            <br>
+            @if (producto.stock > 0) {
+            <p class="Disponible">Producto disponible</p>
+            }@else {
+            <p class="No-Disponible">Producto agotado</p>
+            }
+        </div>
+        }
+    </div>
+</section>

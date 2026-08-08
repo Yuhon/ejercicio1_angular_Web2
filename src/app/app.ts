@@ -7,7 +7,7 @@ import { Productos } from './productos/productos';
 
 @Component({
   selector: 'app-root',
-  imports: [Header, Footer, Productos],
+  imports: [Header, Footer, Productos, RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
