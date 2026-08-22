@@ -49,6 +49,57 @@
     object-fit: cover;
     border-radius: 8px; 
     margin: 20px;
+    transition: tranform 0.3s ease;
+}
+
+.panel img:hover{
+    transform: scale(1.1);
+}
+
+
+/*Temporal para las tarjetas*/
+.catalogo h1,h3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    border: 20px;
+}
+.producto {
+    text-align: center;
+    border: solid 0.5px;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.producto h3{
+    color: #000;
+    text-transform: uppercase;
+}
+
+.producto img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block; /* convierte la imagen en bloque */
+    margin: 0 auto; /* centra horizontalmente */
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.Disponible{
+    background-color: rgb(3, 224, 3);
+}
+
+.No-Disponible{
+    background-color: rgb(244, 10, 10);
 }
 
 

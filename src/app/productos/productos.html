@@ -17,12 +17,11 @@
     <h3>Aquí encontraras todos los productos que necesites</h3>
 
     <div class="productos">
-        @for(producto of productos; track producto.id){
+        @for(producto of productos(); track producto.id){
         <div class="producto">
-            <img src="{{producto.img}}" alt="Producto">
-            <h3>{{producto.nombre}}</h3>
-            <p>$ {{producto.precio}}</p>
-            <p>{{producto.stock}}</p>
+            <img src="{{producto.image}}" alt="Producto">
+            <h3>{{producto.title}}</h3>
+            <p>$ {{producto.price}}</p>
             <br>
             @if (producto.stock > 0) {
             <p class="Disponible">Producto disponible</p>

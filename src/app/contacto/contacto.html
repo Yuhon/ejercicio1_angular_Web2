@@ -3,35 +3,25 @@
 <section class="formulario">
     <div style="margin-top: 10px;">
         <h1>Registrarse</h1>
-        <form [formGroup]="profileForm" (ngSubmit)="enviar()">
+        <form [formGroup]="registrarForm" (ngSubmit)="enviar()">
             <label>Nombre</label>
-            <input formControlName="name" type="text" placeholder="Ingrese su nombre" 
-            minlength="2"
-            >
+            <input formControlName="name" type="text" placeholder="Ingrese su nombre" minlength="2">
 
             <label>Email</label>
-            <input formControlName="email" type="email" placeholder="Ingrese su email"
-            >
+            <input formControlName="email" type="email" placeholder="Ingrese su email">
 
             <label>Edad</label>
-            <input formControlName="age" type="number" placeholder="Ingrese su edad"
-            min="18"
-            >
+            <input formControlName="age" type="number" placeholder="Ingrese su edad" min="18">
 
             <label>Dirección</label>
-            <input formControlName="address" type="text" placeholder="Ingrese su dirección"
-            maxlength="20"
-            >
+            <input formControlName="address" type="text" placeholder="Ingrese su dirección" maxlength="20">
 
             <label>Teléfono</label>
-            <input formControlName="telefono" type="tel" placeholder="Ingrese su teléfono"
-            maxlength="10" minlength="10"
-            >
+            <input formControlName="telefono" type="tel" placeholder="Ingrese su teléfono" maxlength="10"
+                minlength="10">
 
             <label>Contraseña</label>
-            <input formControlName="password" type="password" placeholder="Ingrese su contraseña"
-            minlength="6"
-            >
+            <input formControlName="password" type="password" placeholder="Ingrese su contraseña" minlength="6">
             <!--Existen otros tipos de datos como: 
             date (para feccha), 
             number (solo números), 
@@ -51,17 +41,23 @@
             <button type="submit">Enviar</button>
         </form>
     </div>
+
     <div style="margin-top: 10px;">
         <h1>Iniciar sesión</h1>
-        <form>
-            <label>Email</label>
-            <input formControlName="email" type="email" placeholder="Ingrese su email">
+        <form [formGroup]="loginForm" (ngSubmit)="ingresar()">
+            <label>Nombre</label>
+            <input formControlName="name" type="text" placeholder="Ingrese su nombre">
 
-            <label>Teléfono</label>
-            <input formControlName="contrasenia" type="tel" placeholder="Ingrese su contraseña">
+            <label>Contraseña</label>
+            <input formControlName="password" type="password" placeholder="Ingrese su contraseña">
+
+            @if (errorLogin()) {
+            <p>Usuario o contraseña incorrecto</p>
+            }
 
             <button type="submit">Enviar</button>
         </form>
+        <button (click)="logout()">Cerrar sesión</button>
     </div>
 </section>
 
@@ -69,5 +65,4 @@
 
 <section class="ubicacion">
     <h1>Puedes encontrarnos en:</h1>
-
 </section>

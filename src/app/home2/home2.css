@@ -1,0 +1,105 @@
+.banner {
+    display: flex; /* coloca texto e imagen en columnas */
+    justify-content: space-between; /* separa texto a la izquierda e imagen a la derecha */
+    align-items: center; /* centra verticalmente ambos elementos */
+    background-color: #000; /* fondo negro */
+    color: #fff; /* texto blanco */
+    padding: 40px; /* espacio interno alrededor */
+}
+
+.banner-text {
+    max-width: 60%; /* el texto ocupa máximo 60% del ancho */
+}
+
+.banner-text h1 {
+    color: #ff00aa; /* color magenta para resaltar el título */
+    font-size: 78px; /* tamaño grande para destacar */
+    margin: 10px 0; /* espacio arriba y abajo */
+}
+
+.banner-text h2 {
+    font-size: 28px;
+    color: #ccc;
+}
+
+.banner-text p {
+    font-size: 20px;
+}
+
+.banner-text .brands {
+    font-weight: bold; /* texto en negrita */
+    color: #ff00aa;
+}
+
+.banner-img img{
+    max-width: 250px; /* tamaño máximo de la imagen */
+    border-radius: 10px; /* bordes redondeados */
+}
+
+.panel {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #830c5b;
+}
+
+.panel img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px; 
+    margin: 20px;
+    transition: tranform 0.3s ease;
+}
+
+.panel img:hover{
+    transform: scale(1.1);
+}
+
+
+/*Temporal para las tarjetas*/
+.catalogo h1,h3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    border: 20px;
+}
+.producto {
+    text-align: center;
+    border: solid 0.5px;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.producto h3{
+    color: #000;
+    text-transform: uppercase;
+}
+
+.producto img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    display: block; /* convierte la imagen en bloque */
+    margin: 0 auto; /* centra horizontalmente */
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.Disponible{
+    background-color: rgb(3, 224, 3);
+}
+
+.No-Disponible{
+    background-color: rgb(244, 10, 10);
+}
+
+
